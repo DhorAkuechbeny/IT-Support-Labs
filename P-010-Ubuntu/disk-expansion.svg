@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 355" width="940" height="355" role="img" aria-labelledby="title desc">
+<title id="title">How the extra space reached the Ubuntu root filesystem</title>
+<desc id="desc">I expanded the virtual disk in Hyper-V, extended the partition in parted and grew the filesystem with resize2fs. This sketch shows the order, not measured proportions.</desc>
+<rect width="940" height="355" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#1d3248" font-size="20">
+  <text x="34" y="41" font-size="23" font-weight="bold">Where the extra space went</text>
+  <text x="902" y="40" font-size="17" fill="#52667b" text-anchor="end">Sketch · not to scale</text>
+  <text x="34" y="101" font-weight="bold">1. Hyper-V</text>
+  <text x="34" y="182" font-weight="bold" font-family="monospace">2. parted</text>
+  <text x="34" y="263" font-weight="bold" font-family="monospace">3. resize2fs</text>
+  <rect x="220" y="67" width="685" height="54" rx="5" fill="#e0e6ee"/>
+  <rect x="220" y="67" width="261" height="54" rx="5" fill="#345a83"/>
+  <rect x="220" y="148" width="685" height="54" rx="5" fill="#345a83"/>
+  <rect x="220" y="229" width="685" height="54" rx="5" fill="#076e64"/>
+  <g text-anchor="middle" fill="white">
+    <text x="351" y="101">Original partition</text>
+    <text x="692" y="101" fill="#1d3248">Unallocated space</text>
+    <text x="562" y="182">Extended /dev/sda1 into the free space</text>
+    <text x="562" y="263">Grew the filesystem mounted at /</text>
+  </g>
+  <path d="M562 121v21m0 60v21" stroke="#667e93" stroke-width="2"/>
+  <path d="M562 146l-6 -8h12z M562 227l-6 -8h12z" fill="#667e93"/>
+  <text x="34" y="326" font-family="monospace" font-weight="bold">df -h /</text>
+  <text x="220" y="326">Available space went from <tspan font-weight="bold">5.4 GiB</tspan> to <tspan font-weight="bold" fill="#076e64">33 GiB</tspan>.</text>
+</g>
+</svg>

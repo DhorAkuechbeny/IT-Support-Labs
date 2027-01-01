@@ -4,11 +4,13 @@
 
 I created an Ubuntu 22.04 LTS VM using Hyper-V Quick Create and expanded its virtual disk to 40 GB. Ubuntu could see the larger disk. The root filesystem still showed only **5.4 GiB free**.
 
-## Checking the disk from inside Ubuntu
+![The larger virtual disk left unallocated space after the partition. Extending the partition and then the root filesystem increased available space from 5.4 GiB to 33 GiB.](disk-expansion.svg)
 
 In `parted`, I checked that the unallocated space was directly after `/dev/sda1`. I accepted the GPT correction and extended the partition to the end of the disk. I then grew the filesystem with `resize2fs`.
 
-When I ran `df -h /` again, the root filesystem showed **39 GiB total and 33 GiB available**. I had changed the size in three places before the extra space was available to Ubuntu.
+When I ran `df -h /` again, the root filesystem showed **39 GiB total and 33 GiB available**.
+
+The next time I see a disk get bigger while `/` stays the same size, I'll compare the partition layout with `df -h /` first.
 
 ## Updating and renaming the VM
 
