@@ -31,4 +31,4 @@ I used SSH to manage the server. Samba was already installed, so I checked that 
 
 I added my existing Ubuntu user to Samba's account database and signed in from Windows. I left the Windows registry and guest access policy alone. The lab share still allowed guest access on the server side.
 
-In [the final project](https://github.com/DhorAkuechbeny/P-012-NetworkPlus-Practical-Project), I changed the design. I disabled guest access on the new share, tested an anonymous connection and verified that an authenticated Windows user could save a change over OpenVPN.
+In [the final project](https://github.com/DhorAkuechbeny/P-012-Networking-Practical-Project), I changed the design. I disabled guest access on the new share, tested an anonymous connection and verified that an authenticated Windows user could save a change over OpenVPN.

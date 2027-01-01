@@ -25,4 +25,4 @@ These are example addresses for a repeat of the exercise.
 
 **Routed traffic.** I'd reconnect the router and add a loopback interface on it at `198.51.100.1/32`. A ping from PC A to that address would require the gateway. I'd check the destination MAC address on the first frame leaving PC A, then compare it with the frame sent to PC B.
 
-I later tested real traffic between two virtual LANs in [my Network+ project](https://github.com/DhorAkuechbeny/P-012-NetworkPlus-Practical-Project).
+I later tested real traffic between two virtual LANs in [my networking project](https://github.com/DhorAkuechbeny/P-012-Networking-Practical-Project).

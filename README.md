@@ -46,4 +46,4 @@ I retrieved Service Control Manager event 7040 with `wevtutil` and found the sam
 I wrote these case studies from my lab reports and notes. The home network drawing omits personal identifiers. The Packet Tracer page separates the layout from the tests I'd run next. I still need to verify a File History restore.
 
 
-[Networking final project - Sharing files over a VPN](https://github.com/DhorAkuechbeny/P-012-NetworkPlus-Practical-Project)
+[Networking final project - Sharing files over a VPN](https://github.com/DhorAkuechbeny/P-012-Networking-Practical-Project)

@@ -24,4 +24,4 @@ One of my earlier attempts ended in `AUTH_FAILED`. I had typed a full stop where
 
 In December I ran a different test. This time I put Windows on the WAN side and checked whether it could actually read and edit a file over the VPN.
 
-[See the Windows capture and file test](https://github.com/DhorAkuechbeny/P-012-NetworkPlus-Practical-Project/blob/main/TESTS.md)
+[See the Windows capture and file test](https://github.com/DhorAkuechbeny/P-012-Networking-Practical-Project/blob/main/TESTS.md)
