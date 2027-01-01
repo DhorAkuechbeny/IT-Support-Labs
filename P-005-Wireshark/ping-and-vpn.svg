@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 332" width="940" height="332" role="img" aria-labelledby="title desc">
+<title id="title">Two tests from Ubuntu to the same pfSense LAN interface</title>
+<desc id="desc">All four pings failed. OpenVPN used UDP port 1194 and connected. The tunnel address was 10.8.8.2/24.</desc>
+<rect width="940" height="332" fill="#f6f8fa"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#182b41" font-size="20">
+  <g font-weight="bold" font-size="24">
+    <text x="140" y="44">Ubuntu</text><text x="800" y="44">pfSense LAN</text>
+  </g>
+  <text x="140" y="73" font-family="monospace">enp0s3</text><text x="800" y="73" font-family="monospace">192.168.56.2</text>
+  <path d="M140 91V295 M800 91V295" stroke="#aab8c5" stroke-width="2"/>
+  <text x="470" y="119">ICMP echo request × 4</text>
+  <path d="M140 137H779" stroke="#ae4521" stroke-width="3" stroke-dasharray="9 5"/>
+  <path d="M790 127l20 20m0-20l-20 20" stroke="#ae4521" stroke-width="5"/>
+  <text x="470" y="170" fill="#993710" font-weight="bold">0 replies</text>
+  <text x="470" y="222">OpenVPN over UDP 1194</text>
+  <path d="M140 239H795 M800 256H145" stroke="#006f62" stroke-width="3"/>
+  <path d="M800 239l-16 -8v16z M140 256l16 -8v16z" fill="#006f62"/>
+  <text x="470" y="294" fill="#006859" font-weight="bold">Connected · tun0 received 10.8.8.2/24</text>
+</g>
+</svg>

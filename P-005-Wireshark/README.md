@@ -6,21 +6,17 @@ On the network I built in [P-002](../P-002-pfSense/README.md), I could ping the 
 
 I placed a rule blocking IPv4 Echo Requests to the pfSense LAN address above the general LAN allow rule. I kept UDP 1194 open for OpenVPN.
 
-## Two tests against the same address
+![Four pings to the pfSense LAN address went unanswered. OpenVPN connected over UDP 1194 and assigned 10.8.8.2/24 to tun0.](ping-and-vpn.svg)
 
-| What I tried | What happened |
-| --- | --- |
-| With the VPN disconnected, ping the pfSense LAN address four times | 4 sent, 0 received |
-| Connect the Ubuntu VPN client | The client reported `Initialization Sequence Completed` and `tun0` received `10.8.8.2/24` |
-| Open the VPN status page on pfSense | The tunnel address matched and traffic counters showed activity in both directions |
+With the VPN disconnected, I sent four pings to the LAN address and got nothing back. That was the result I wanted. I hadn't tested the tunnel address.
 
-The ping was to the router's LAN address. I didn't test echo requests to its tunnel address.
+Then I started OpenVPN. Once I saw `Initialization Sequence Completed`, I checked `tun0` on Ubuntu. Its address was `10.8.8.2/24`. I found the same tunnel address on the pfSense VPN status page, with traffic going both ways.
 
 ## Why I chose the Ethernet interface
 
 I wanted to see the traffic carrying the VPN across the host-only network. I selected `enp0s3` in Wireshark and applied the display filter `udp.port == 1194`. I could see control packets and OpenVPN data packets between the Ubuntu client and pfSense. When I stopped the client, the log showed the tunnel address being removed.
 
-One of my earlier attempts ended in `AUTH_FAILED`. I had typed a full stop where the username had a hyphen. Correcting the username let me sign in with the same profile.
+On an earlier attempt I got `AUTH_FAILED`. I'd typed a full stop instead of a hyphen in my username. I corrected it and signed in with the same VPN profile.
 
 In December I ran a different test. This time I put Windows on the WAN side and checked whether it could actually read and edit a file over the VPN.
 
