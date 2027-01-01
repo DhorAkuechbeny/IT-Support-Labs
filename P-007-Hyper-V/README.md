@@ -16,7 +16,11 @@ I connected the guest to an external switch bound to the laptop's Wi-Fi adapter.
 | Upload | 199.33 Mbps | 0.84 Mbps |
 | Latency | 18 ms | 18 ms |
 
-I used different test servers. That made it hard to tell how much of the difference came from the virtual switch. I'd repeat the runs against the same server and then try a wired connection. I didn't measure a fix for the slow upload.
+> **What I'd do differently**
+>
+> I used different Speedtest servers. I'd pick one server and run both tests again over Wi-Fi before trying a cable. Otherwise, if the upload improved, I'd still be guessing what made the difference.
+
+I didn't pin down the cause of the slow upload or verify a fix.
 
 After activation, I disconnected the guest and removed the temporary external switch. I kept the VM for later exercises.
 
