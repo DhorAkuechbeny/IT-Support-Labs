@@ -28,8 +28,17 @@ The file was readable even while the pool was degraded. That’s why I checked t
 
 **Spanning and striping.** I built a spanned volume across two lab disks and later used those disks for a 9.96 GB striped volume. I ran the failure test on the separate parity pool.
 
-## File History | Open issue
+## File History on December 8
 
-In the backup exercise, I selected **Run now** and didn't see the status change. I couldn't confirm that a new backup had completed. The parity test above showed that a file stayed accessible after a disk failure. It didn't test recovery of an older version.
+I clicked **Run now** and the time didn't change. File History was on, but **Files last copied** still showed 1:08 PM. In Documents, the test file showed a modification time of 2:28 PM.
 
-To close this issue, I'd save two versions of a test file, confirm that File History recorded them, restore the earlier copy to another folder and compare the contents. I haven't verified that restore yet.
+I checked the backup drive directly in PowerShell.
+
+```powershell
+Get-ChildItem 'E:\FileHistory' -Recurse -File -Filter 'FileHistoryTest*' |
+    Select-Object FullName, LastWriteTime
+```
+
+I got eight matches under the backup copy of my `Assignment9` folder. The paths were cut short in the output, so I couldn't read the full timestamps in my screenshot. I could see that File History had saved copies. I couldn't tell whether that click had created a new one.
+
+**Still open - restore the second edit.** Next time I'll change one line to `edit 1`, then `edit 2`, then `edit 3`, checking for a backup after each change. I'll restore the copy from the second edit to another folder and open both files side by side. I should see `edit 2` in the restored file and `edit 3` in the original.

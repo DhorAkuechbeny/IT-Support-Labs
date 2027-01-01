@@ -38,12 +38,11 @@ I retrieved Service Control Manager event 7040 with `wevtutil` and found the sam
 | --- | --- | --- |
 | [P-006 - Windows installation](P-006-Windows/README.md) | Windows 1, 2 | Clean installation, drivers, local accounts, kiosk removal and BitLocker |
 | [P-007 - Hyper-V and networking](P-007-Hyper-V/README.md) | Windows 3, 4, 5 | Virtual switches, IPv4, DHCP and adapter settings |
-| [P-008 - Storage and recovery](P-008-Storage/README.md) | Windows 6, 7, 9 | NTFS conversion, VHDX, parity repair and an unresolved File History test |
+| [P-008 - Storage and recovery](P-008-Storage/README.md) | Windows 6, 7, 9 | NTFS conversion, VHDX, parity repair and [File History restore still to verify](P-008-Storage/README.md#file-history-on-december-8) |
 | [P-009 - Remote management](P-009-Remote-Management/README.md) | Windows 8 | RDP, MMC, Event Viewer and access permissions |
 | [P-010 - Ubuntu administration](P-010-Ubuntu/README.md) | Linux 1, 2, 4, 5 | Disk expansion, upgrades, IP settings, users and files |
 | [P-011 - SSH and Samba](P-011-SSH-Samba/README.md) | Linux 3, 6 | Remote access and authenticated file sharing |
 
-I wrote these case studies from my lab reports and notes. The home network drawing omits personal identifiers. The Packet Tracer page separates the layout from the tests I'd run next. I still need to verify a File History restore.
-
+I wrote these case studies from my lab reports and notes. The home network drawing omits personal identifiers. The Packet Tracer page separates the layout from the tests I'd run next.
 
 [Networking final project - Sharing files over a VPN](https://github.com/DhorAkuechbeny/P-012-Networking-Practical-Project)
